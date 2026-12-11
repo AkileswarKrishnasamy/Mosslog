@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
+import BrandLogo from './BrandLogo';
 
 export default function AuthView({ onEnterLocalMode }) {
   const [authMode, setAuthMode] = useState('signin'); // 'signin' | 'signup'
@@ -64,7 +65,7 @@ export default function AuthView({ onEnterLocalMode }) {
       <div className="auth-card">
         <div className="auth-header">
           <div className="brand" style={{ marginBottom: 10 }}>
-            <span className="brand-mark" aria-hidden="true" />
+            <BrandLogo size={26} />
             <span className="brand-name">Mosslog</span>
           </div>
           <h1 className="auth-title">

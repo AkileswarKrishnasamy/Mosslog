@@ -3,6 +3,7 @@ import { LogOut } from 'lucide-react';
 import { isSupabaseConfigured, supabase } from './lib/supabase';
 import { getReflectionStore } from './lib/storage';
 import AuthView from './components/AuthView';
+import BrandLogo from './components/BrandLogo';
 import ReflectionComposer from './components/ReflectionComposer';
 import Heatmap from './components/Heatmap';
 import ReflectionList from './components/ReflectionList';
@@ -119,7 +120,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand">
-            <span className="brand-mark" aria-hidden="true" />
+            <BrandLogo size={26} />
             <h1 className="brand-name">Mosslog</h1>
             <span className="brand-tagline">daily reflection</span>
           </div>
