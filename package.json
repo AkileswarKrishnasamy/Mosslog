@@ -1,6 +1,6 @@
 {
   "name": "mosslog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,10 +9,16 @@
     "preview": "vite preview",
     "test": "vitest run"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "daily-reflection",
+    "journal",
+    "heatmap",
+    "react",
+    "supabase"
+  ],
+  "author": "Akileswar Krishnasamy",
+  "license": "MIT",
+  "description": "A calm, minimal daily reflection web app with dynamic categories and a 52-week activity heatmap.",
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
     "lucide-react": "^1.90.0",
